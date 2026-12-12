@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+videos/
+*.tfevents*
+.DS_Store
